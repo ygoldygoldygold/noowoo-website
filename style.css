@@ -150,6 +150,7 @@ footer {
 .cta .store:hover, .cta .store:focus { background: #4f46e5; color: #fff; text-decoration: none; }
 .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0 8px; }
 .shots img { width: 100%; height: auto; border-radius: 16px; }
+.imports li { margin-bottom: 10px; }
 details { border-top: 1px solid rgba(255, 255, 255, 0.08); padding: 12px 0; }
 details summary { cursor: pointer; color: #fff; font-weight: 600; }
 @media (max-width: 480px) {
