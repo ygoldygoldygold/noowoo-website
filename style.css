@@ -158,3 +158,7 @@ details summary { cursor: pointer; color: #fff; font-weight: 600; }
   .shots img:nth-child(3) { display: none; }
   .article h1 { font-size: 1.5rem; }
 }
+
+/* "NooWoo" with the app icon's N: the drawing stands on the baseline, as tall as a capital. */
+.wordmark { display: inline-flex; align-items: baseline; unicode-bidi: isolate; font-weight: 700; }
+.wordmark img, .article .brand .wordmark img { height: 0.86em; width: auto; margin-right: 0.04em; border-radius: 0; }
