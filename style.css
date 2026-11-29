@@ -140,7 +140,7 @@ footer {
 
 /* Article pages (guides; the Hebrew ones are RTL) */
 .article { line-height: 1.75; }
-.article .brand { display: inline-flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; margin-bottom: 24px; }
+.article .brand { display: inline-flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; }
 .article .brand img { border-radius: 10px; }
 .article h1 { font-size: 1.9rem; line-height: 1.3; }
 .article .lead { color: var(--text-muted); font-size: 1.1rem; }
@@ -162,3 +162,16 @@ details summary { cursor: pointer; color: #fff; font-weight: 600; }
 /* "NooWoo" with the app icon's N: the drawing stands on the baseline, as tall as a capital. */
 .wordmark { display: inline-flex; align-items: baseline; unicode-bidi: isolate; font-weight: 700; }
 .wordmark img, .article .brand .wordmark img { height: 0.86em; width: auto; margin-right: 0.04em; border-radius: 0; }
+
+/* One language per page; this link goes to the same page in the other one. */
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+.lang { font-size: 0.9rem; padding: 6px 12px; border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 999px; white-space: nowrap; }
+.lang:hover, .lang:focus { text-decoration: none; border-color: rgba(255, 255, 255, 0.4); }
+.landing .lang-row { margin: 0 0 24px; }
+/* The pricing answer: what is free stands out, what Premium adds follows. */
+details ul { margin: 8px 0 12px; }
+details ul.free li { color: #fff; }
+details .free-title { margin-bottom: 0; }
+/* Links wrap as whole items; the dots between them would be left hanging at line ends. */
+.landing .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; }
+.landing .links .sep { display: none; }
